@@ -26,7 +26,7 @@ class Person{
     }
 }
 
-public class _9_SortObjectsByField {
+public class _09_SortObjectsByField {
     public static void main(String[] args) {
 
         List<Person> people = new ArrayList<>();
